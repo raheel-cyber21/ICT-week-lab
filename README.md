@@ -16,6 +16,7 @@ My Learning Goals
 - Improve my programming skills.
 - Learn GitHub and Git.
 
-Learn. Secure. Innovate.# ICT-week-lab
+Learn. Secure. Innovate.
 I am learning GitHub and Cyber Security.
 Step 4
+This is my first GitHub branch change.
