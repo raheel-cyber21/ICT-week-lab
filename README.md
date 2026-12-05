@@ -17,3 +17,5 @@ My Learning Goals
 - Learn GitHub and Git.
 
 Learn. Secure. Innovate.# ICT-week-lab
+I am learning GitHub and Cyber Security.
+Step 4
